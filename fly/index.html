@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fly: Support</title>
+<style>
+:root{color-scheme:light dark;--bg:#ffffff;--text:#111111;--muted:#5f5f66;--card:#f5f5f7;--line:#dedee3;--accent:#0a6fa8}
+@media (prefers-color-scheme:dark){:root{--bg:#000000;--text:#f5f5f7;--muted:#a1a1a8;--card:#141416;--line:#2c2c30;--accent:#22c8f5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;font-size:17px;line-height:1.55}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{font-family:serif;font-size:34px;line-height:1.15;margin:0 0 6px}
+h2{font-size:21px;margin:34px 0 8px}
+h3{font-size:18px;margin:26px 0 6px}
+p,li{margin:0 0 12px}
+a{color:var(--accent)}
+.muted{color:var(--muted);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:18px 0}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>Fly.</h1>
+<p class="muted">A pilot logbook for iPhone and Apple Watch.</p>
+<p>Fly keeps your logbook, checks your currency and shows live aviation weather and traffic. It suits private pilots, airline pilots, instructors and examiners. There is no account, and your logbook stays on your iPhone.</p>
+<p><strong>Fly is an aid, not an authority.</strong> It is not for navigation, its weather is not an official briefing, and its currency and flight time figures are not the legal record of your flying.</p>
+<div class="card">
+<h2 style="margin-top:0">Get in touch</h2>
+<p>Email <a href="mailto:combineapp.support@gmail.com">combineapp.support@gmail.com</a>, or use Send feedback under About Fly at the bottom of the Pilot tab, which adds your app version for you. I read every message and usually reply within a few days.</p>
+</div>
+<h2>Questions people ask</h2>
+<h3>Where is my logbook kept, and how do I move it to a new phone?</h3>
+<p>On your iPhone only. Fly has no account and no server. In the Pilot tab, open Export and backup and choose Back up everything, then save the file somewhere safe. On the new phone choose Restore a backup. The <a href="privacy/">privacy policy</a> has the detail.</p>
+<h3>How do I log a flight as it happens?</h3>
+<p>On the Logbook tab choose Start a flight, set the route and press Off blocks now. The flight shows on your Lock Screen and on your Apple Watch. When you park, press On blocks and the entry opens with the times filled in for you to check and save.</p>
+<h3>Why are there no aircraft on the radar?</h3>
+<p>Traffic comes from adsb.lol, a network of volunteer receivers, so coverage is thin in quiet areas and some aircraft do not broadcast. The service also limits how many requests one internet connection can make in a day. If Fly says the limit has been reached, traffic comes back by itself later. The rain layer is offered only over the contiguous United States.</p>
+<h3>What does Scan with Claude need?</h3>
+<p>Your own Anthropic API key, which you paste into Pilot, Scan logbook pages. The photo of your page then goes to Anthropic to be read. If you would rather nothing left your phone, choose On this iPhone and Fly reads the page with Apple's text recognition. Either way you check each line before it is saved.</p>
+<h3>What does Fly Premium add, and how do I restore it?</h3>
+<p>Premium is one payment with no subscription. It adds Your year in flying in full and a Home Screen widget with the weather at your home airport. Logging, weather, traffic, currency, reminders, the Apple Watch app, the PDF logbook, CSV export and backups are free. To restore it on a new phone, open Pilot, then Fly Premium, then Restore purchase, signed in with the same Apple Account.</p>
+<h3>The animations do not move on my phone. Why?</h3>
+<p>Fly follows the Reduce Motion setting on your iPhone. To see the animations anyway, open Pilot and set Animations to Always on.</p>
+<footer><a href="privacy/">Privacy policy</a> · © 2026 Mohammed Ali Tahir</footer>
+</main>
+</body>
+</html>
